@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=440, initial-scale=1.0">
+<title>Air Ticket - Necity</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Plus Jakarta Sans', sans-serif;
+}
+
+body{
+  background:#f3f4f6;
+  display:flex;
+  justify-content:center;
+}
+
+.app{
+  width:440px;
+  min-height:100vh;
+  background:#f3f4f6;
+}
+
+/* Header */
+.header{
+  background:linear-gradient(135deg,#1565FF,#0d47a1);
+  color:white;
+  padding:28px 20px;
+  border-bottom-left-radius:30px;
+  border-bottom-right-radius:30px;
+}
+
+.header h1{
+  font-size:22px;
+}
+
+/* Content */
+.content{
+  padding:20px;
+}
+
+.card{
+  background:white;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+  margin-bottom:20px;
+}
+
+label{
+  font-size:13px;
+  color:#555;
+}
+
+input, select{
+  width:100%;
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  margin-top:6px;
+  margin-bottom:14px;
+  outline:none;
+}
+
+input:focus, select:focus{
+  border-color:#1565FF;
+}
+
+.main-btn{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#1565FF;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* Flight list */
+.flight{
+  border:1px solid #eee;
+  border-radius:14px;
+  padding:14px;
+  margin-bottom:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.flight-info{
+  font-size:13px;
+  color:gray;
+}
+
+.book-btn{
+  background:#1565FF;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <h1>Air Ticket Booking</h1>
+  </div>
+
+  <div class="content">
+
+    <!-- Search Card -->
+    <div class="card">
+      <label>From (Airport)</label>
+      <input type="text" placeholder="Dhaka (DAC)">
+
+      <label>To (Destination)</label>
+      <input type="text" placeholder="Cox's Bazar (CXB)">
+
+      <label>Departure Date</label>
+      <input type="date">
+
+      <label>Return Date (Optional)</label>
+      <input type="date">
+
+      <label>Passengers</label>
+      <select>
+        <option>1 Adult</option>
+        <option>2 Adults</option>
+        <option>3 Adults</option>
+      </select>
+
+      <label>Class</label>
+      <select>
+        <option>Economy</option>
+        <option>Business</option>
+      </select>
+
+      <button class="main-btn">Search Flights</button>
+    </div>
+
+    <!-- Available Flights -->
+    <div class="card">
+
+      <div class="flight">
+        <div>
+          <strong>Biman Bangladesh</strong>
+          <div class="flight-info">10:30 AM → 11:40 AM</div>
+          <div class="flight-info">৳4,500</div>
+        </div>
+        <button class="book-btn">Book</button>
+      </div>
+
+      <div class="flight">
+        <div>
+          <strong>US-Bangla Airlines</strong>
+          <div class="flight-info">01:15 PM → 02:20 PM</div>
+          <div class="flight-info">৳4,200</div>
+        </div>
+        <button class="book-btn">Book</button>
+      </div>
+
+      <div class="flight">
+        <div>
+          <strong>Air Astra</strong>
+          <div class="flight-info">06:00 PM → 07:10 PM</div>
+          <div class="flight-info">৳4,350</div>
+        </div>
+        <button class="book-btn">Book</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
